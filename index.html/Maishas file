@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maisha | Knowledge Portfolio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f8fc;color:#20283a;line-height:1.7}
+header{background:#172b4d;color:white;padding:65px 8%;text-align:center}
+header h1{font-size:38px;margin:0}
+header p{font-size:17px;color:#dce5f5}
+nav{background:white;padding:15px;text-align:center;position:sticky;top:0}
+nav a{margin:0 12px;color:#254d7a;text-decoration:none;font-weight:bold}
+main{max-width:950px;margin:35px auto;padding:0 20px}
+section{background:white;padding:28px;margin-bottom:22px;border-radius:14px;box-shadow:0 3px 15px #0000000b}
+h2{color:#254d7a}
+.tag{display:inline-block;background:#e8effa;padding:6px 12px;border-radius:20px;margin:5px;font-size:14px}
+footer{text-align:center;background:#172b4d;color:white;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>Maisha's Knowledge Portfolio</h1>
+<p>Exploring Biotechnology, Biochemistry, Molecular Biology and Medical Microbiology</p>
+</header>
+<nav>
+<a href="#about">About</a>
+<a href="#subjects">Subjects</a>
+<a href="#research">Research</a>
+<a href="#learning">Learning</a>
+</nav>
+<main>
+<section id="about">
+<h2>About This Platform</h2>
+<p>Welcome to my personal knowledge and learning platform. This website is dedicated to exploring biological sciences, understanding scientific concepts and sharing knowledge.</p>
+<p>My academic interests include medical biotechnology, molecular biology, biochemistry and clinical microbiology.</p>
+</section>
+<section id="subjects">
+<h2>Areas of Interest</h2>
+<span class="tag">Biotechnology</span>
+<span class="tag">Biochemistry</span>
+<span class="tag">Molecular Biology</span>
+<span class="tag">Medical Microbiology</span>
+<span class="tag">Genetics</span>
+<span class="tag">Research</span>
+</section>
+<section id="research">
+<h2>Research & Academic Interests</h2>
+<p>Exploring antimicrobial resistance, bacterial pathogenesis, molecular mechanisms of disease and the applications of biotechnology in healthcare.</p>
+</section>
+<section id="learning">
+<h2>Knowledge & Learning Resources</h2>
+<p>This section will gradually include study notes, scientific explanations, research summaries and educational resources.</p>
+</section>
+</main>
+<footer>
+<p>Maisha's Knowledge Portfolio | Built with curiosity and a love for science.</p>
+</footer>
+</body>
+</html>
